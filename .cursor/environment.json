@@ -1,0 +1,11 @@
+{
+  "name": "CAF-FINAL (TCU CAF audit indexer)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "elasticsearch",
+      "command": "ES_JAVA_OPTS='-Xms1g -Xmx1g' .local/elasticsearch-8.15.3/bin/elasticsearch"
+    }
+  ]
+}

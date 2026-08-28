@@ -13,8 +13,12 @@ _artefatos_latex/*.out
 
 # Ferramentas / editores (artefatos gerados, não versionar)
 .codegraph/
-.cursor/
 .vscode/
+
+# .cursor: ignora artefatos gerados, mas versiona a config do ambiente Cloud Agent
+.cursor/*
+!.cursor/environment.json
+!.cursor/install.sh
 
 # Pastas de dados/evidência pesadas — GBs de binários (PDFs, mp3, installers, CSV),
 # contêm segredos (.env). Nunca versionar.
